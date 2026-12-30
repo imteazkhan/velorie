@@ -596,3 +596,20 @@ Prioritize artistic direction, memorable interactions, premium craftsmanship, an
 Make VELORIÉ feel like a luxury beauty brand that customers can experience, not simply a website where they purchase products.
 
 Deliver a complete, responsive, interactive, visually polished website with reusable components and production-oriented code.
+
+---
+
+# Development
+
+```bash
+npm install
+npm run dev        # http://localhost:3000
+npm run build && npm start
+npm run test:e2e   # needs a running server and Google Chrome
+```
+
+- **Payments:** with no keys, checkout runs as a local demo. Copy `.env.example` to `.env.local` and add Stripe **test** keys to use Stripe test mode. Live keys are ignored.
+- **3D models:** `src/components/three`. The peony is a GPU-deformed flower with a single "open" value, driven by scroll in `src/components/home/Hero.tsx`.
+- **Product photography:** rendered from those same models. With `npm run dev` running, `npm run render:stills` rebuilds `src/components/assets/renders`.
+- **Content and prices:** `src/lib/catalog.ts`, `src/lib/journal.ts`, `src/lib/ingredients.ts`, `src/lib/site.ts`.
+- **Before launch:** connect real services to `/api/newsletter` and `/api/contact`, add accounts and an order database, verify ingredient claims, replace sample reviews, social links and legal text.

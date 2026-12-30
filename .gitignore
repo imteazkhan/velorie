@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+.env*.local
+.env
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+
+# Third-party brand photos: kept locally, never committed
+src/components/assets/photos/o4.png
+src/components/assets/photos/o7.png
+src/components/assets/photos/o9.png
+src/components/assets/photos/o10.png
+src/components/assets/photos/o11.png
